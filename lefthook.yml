@@ -1,0 +1,11 @@
+pre-commit:
+  commands:
+    lint:
+      run: task lint
+    tidy-check:
+      run: task tidy:check
+
+commit-msg:
+  commands:
+    commitlint:
+      run: npx commitlint --edit {1}
